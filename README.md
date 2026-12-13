@@ -1,5 +1,8 @@
 # TYR — Zero-Dependency C++20 EVM & Cryptographic Protocol Engine
 
+<p align="center">
+  <img src="assets/tyr.png" alt="TYR"></p>
+
 **TYR** is a bare-metal, zero-dependency C++20 Ethereum Virtual Machine (EVM), Recursive Length Prefix (RLP) binary codec, and Keccak-256 cryptographic engine built entirely from scratch. Designed for offline transaction inspection, deterministic smart-contract bytecode tracing, and cryptographic verification without Node.js dependencies, browser extensions, or external big-integer libraries.
 
 ## Core Architecture & Features
